@@ -1,5 +1,3 @@
-# PHAN_TICH.md
-
 # Phân tích và thiết kế: quầy thuốc Long Châu
 
 ## 1. Input / Output
